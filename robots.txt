@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /README.md
+Disallow: /VALIDAR.md
+Disallow: /assets/scooters/README.txt
+
+# Quando o dominio final estiver definido, acrescente a linha abaixo
+# com a URL absoluta gerada por tools/gerar-sitemap.ps1:
+# Sitemap: https://www.seudominio.com.br/sitemap.xml

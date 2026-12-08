@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="titulo">
+  <title id="titulo">Espaço reservado para a foto oficial da scooter X13 2027</title>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#181c11"/>
+      <stop offset="0.55" stop-color="#11140c"/>
+      <stop offset="1" stop-color="#0a0b08"/>
+    </linearGradient>
+    <pattern id="grade" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#262d19" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="brilho" cx="0.72" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#c9f53f" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#c9f53f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#fundo)"/>
+  <rect width="1200" height="1500" fill="url(#grade)" opacity="0.72"/>
+  <rect width="1200" height="1500" fill="url(#brilho)"/>
+
+  <!-- marcas de corte -->
+  <g stroke="#4b5532" stroke-width="2" opacity="0.9">
+    <path d="M60 100V60h40M1140 60h-40v40M60 1400v40h40M1140 1440h-40v-40"/>
+  </g>
+
+  <!-- silhueta técnica da scooter -->
+  <g fill="none" stroke="#4d5833" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- rodas -->
+    <circle cx="342" cy="1028" r="108"/>
+    <circle cx="862" cy="1028" r="108"/>
+    <circle cx="342" cy="1028" r="54" stroke="#394226"/>
+    <circle cx="862" cy="1028" r="54" stroke="#394226"/>
+
+    <!-- para-lamas -->
+    <path d="M234 1028a108 108 0 0 1 216 0"/>
+    <path d="M754 1028a108 108 0 0 1 216 0"/>
+
+    <!-- assoalho e carenagem -->
+    <path d="M430 1000h330"/>
+    <path d="M430 1000c-40 0-78-14-104-40-22-22-28-48-20-74 8-26 30-44 58-50"/>
+    <path d="M760 1000c36 0 68-12 92-34 26-24 38-58 32-92l-14-72"/>
+
+    <!-- banco -->
+    <path d="M388 824c34-18 80-26 132-26 46 0 82 6 108 18 14 6 20 16 18 28-2 12-12 20-26 22-50 8-118 10-196 4-22-2-36-10-38-24-1-9 0-16 2-22Z" fill="#171b10"/>
+    <path d="M500 866v96"/>
+
+    <!-- coluna e guidão -->
+    <path d="M812 1004c10-54 16-108 14-162-1-38-6-74-14-108"/>
+    <path d="M812 734c-2-26-4-48-8-68"/>
+    <path d="M762 652h142"/>
+    <path d="M776 652l-16-26"/>
+    <path d="M892 652l16-26"/>
+    <path d="M812 1004l-18 24"/>
+
+    <!-- farol -->
+    <circle cx="868" cy="786" r="30"/>
+
+    <!-- descanso -->
+    <path d="M470 1058l-36 44"/>
+  </g>
+
+  <!-- detalhes em verde limão -->
+  <g fill="none" stroke="#c9f53f" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="342" cy="1028" r="108" stroke-width="2" opacity="0.55"/>
+    <circle cx="862" cy="1028" r="108" stroke-width="2" opacity="0.55"/>
+    <circle cx="342" cy="1028" r="54" stroke-width="2" opacity="0.8"/>
+    <circle cx="862" cy="1028" r="54" stroke-width="2" opacity="0.8"/>
+    <path d="M468 986h250" stroke-width="8" opacity="0.9"/>
+    <circle cx="868" cy="786" r="30" stroke-width="4"/>
+    <path d="M874 758l-20 32h14l-8 26 22-34h-14z" fill="#c9f53f" stroke="none"/>
+    <path d="M744 1004c34 0 64-11 87-32" stroke-width="3" opacity="0.8"/>
+  </g>
+
+  <!-- cota vertical -->
+  <g stroke="#394226" stroke-width="1">
+    <path d="M1060 300v880" stroke-dasharray="4 10"/>
+    <path d="M1048 300h24M1048 1180h24"/>
+  </g>
+  <text x="1078" y="752" fill="#59633f" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2" transform="rotate(90 1078 752)">PROPORÇÃO 4:5</text>
+
+</svg>
